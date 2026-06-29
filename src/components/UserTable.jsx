@@ -33,7 +33,7 @@ function UserTable({
       <table>
         <thead>
           <tr>
-            <th>ID</th>
+            <th>No.</th>
             <th>Name</th>
             <th>Email</th>
             <th>Role</th>
